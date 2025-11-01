@@ -1,0 +1,110 @@
+alerts:
+  enabled: true
+  permission: focus.alerts
+  format: "&7[&bFocus&7] &f%player% &7failed &f%check% &7x%vl% &8(%info%)"
+  log-to-file: true
+
+performance:
+  analysis:
+    interval-ticks: 1
+    players-per-tick: 80
+
+checks:
+  autoban:
+    enabled: false
+  defaults:
+    enabled: true
+    max-buffer: 5.0
+    decay: 0.05
+    autoban-threshold: 12
+  movement:
+    speed:
+      enabled: true
+      max-buffer: 7.5
+      decay: 0.04
+    flight:
+      enabled: true
+      max-buffer: 6.0
+      decay: 0.08
+    timer:
+      enabled: true
+      max-buffer: 6.0
+      decay: 0.1
+    velocity:
+      enabled: true
+      max-buffer: 5.0
+      decay: 0.05
+    nofall:
+      enabled: true
+      max-buffer: 5.0
+      decay: 0.08
+    jesus:
+      enabled: true
+      max-buffer: 4.5
+      decay: 0.07
+    step:
+      enabled: true
+      max-buffer: 4.0
+      decay: 0.06
+    noslow:
+      enabled: true
+      max-buffer: 5.0
+      decay: 0.06
+    inventorymove:
+      enabled: true
+      max-buffer: 4.0
+      decay: 0.05
+    omnisprint:
+      enabled: true
+      max-buffer: 5.0
+      decay: 0.05
+  combat:
+    killaura:
+      enabled: true
+      max-buffer: 8.0
+      decay: 0.05
+    autoclicker:
+      enabled: true
+      max-buffer: 6.0
+      decay: 0.04
+    aimconsistency:
+      enabled: true
+      max-buffer: 5.0
+      decay: 0.05
+    reach:
+      enabled: true
+      max-buffer: 6.0
+      decay: 0.05
+    hitbox:
+      enabled: true
+      max-buffer: 5.0
+      decay: 0.05
+  world:
+    scaffold:
+      enabled: true
+      max-buffer: 5.0
+      decay: 0.05
+    tower:
+      enabled: true
+      max-buffer: 4.5
+      decay: 0.05
+  packet:
+    badpackets:
+      enabled: true
+      max-buffer: 5.0
+      decay: 0.05
+    blink:
+      enabled: true
+      max-buffer: 4.5
+      decay: 0.06
+
+redis:
+  enabled: false
+  host: localhost
+  port: 6379
+  password: ""
+  database: 0
+  timeout-millis: 2000
+  expire-seconds: 1800
+  key-prefix: focus:violations
+  max-pool-size: 8

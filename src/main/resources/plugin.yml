@@ -1,0 +1,13 @@
+name: Focus
+main: me.grookee.focus.FocusPlugin
+version: 1.0.0
+author: Grookee
+commands:
+  focus:
+    description: Primary command for the Focus anticheat.
+    usage: /<command> [reload|status]
+    permission: focus.command
+permissions:
+  focus.command:
+    description: Allows using the Focus command.
+    default: op
